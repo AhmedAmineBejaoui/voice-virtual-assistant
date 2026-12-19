@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# voice-virtual-assistant
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Local voice assistant with Whisper, Ollama and Piper. · Python
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Lokaler Sprachassistent mit Whisper, Ollama und Piper. · Python
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Assistant vocal local avec Whisper, Ollama et Piper. · Python
+
+</details>
+
+---
+
 # Voice Virtual Assistant
 
  [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
