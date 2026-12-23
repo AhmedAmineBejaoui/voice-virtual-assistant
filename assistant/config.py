@@ -1,5 +1,5 @@
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -17,7 +17,7 @@ class Settings:
     ollama_model: str = "qwen2.5:3b"
     whisper_model: str = "base"
     record_seconds: int = 8
-    eleven_key: str = ""
+    eleven_key: str = field(default="", repr=False)
     eleven_voice: str = ""
 
     @classmethod
