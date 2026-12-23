@@ -62,5 +62,5 @@ Unit tests use mocked network calls. Set `RUN_OLLAMA_TEST=1` to run the optional
 
 ## Limitations and privacy
 
-Tunisian Arabic uses a Jordanian Piper voice, so pronunciation and mixed-language recognition may vary. Audio is not saved by default. To use ElevenLabs, set `VOICE_PROVIDER=elevenlabs`, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID` in `.env` and install ffmpeg. This sends audio and response text to ElevenLabs and may incur charges. Never commit keys.
+Tunisian Arabic uses a Jordanian Piper voice, so pronunciation and mixed-language recognition may vary. Audio is not saved by default. To use ElevenLabs, set `VOICE_PROVIDER=elevenlabs`, `ELEVENLABS_API_KEY` and `ELEVENLABS_VOICE_ID` in `.env` and install ffmpeg. This sends audio and response text to ElevenLabs and may incur charges. Redirects are rejected so credentials and audio are not forwarded to a different endpoint. Never commit keys.
 

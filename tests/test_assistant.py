@@ -43,11 +43,13 @@ def test_failed_chat_does_not_add_history():
 
 def test_cloud_transcription_mocked():
     response = Mock()
+    response.status_code = 200
     response.json.return_value = {"text": "Bonjour"}
     settings = Settings(provider="elevenlabs", eleven_key="test", eleven_voice="test")
     with patch("assistant.eleven.requests.post", return_value=response) as post:
         assert ElevenAudio(settings).transcribe(b"wav", "fr") == "Bonjour"
         assert post.call_args.kwargs["data"]["language_code"] == "fra"
+        assert post.call_args.kwargs["allow_redirects"] is False
 
 
 def test_recording_format():
